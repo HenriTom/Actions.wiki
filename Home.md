@@ -13,3 +13,9 @@ The "Actions" Mod is a Minecraft client-side modification that allows players to
 **Client-Side Focus:** All features work without requiring server-side support.
 
 **Ease of Use:** Intuitive command system for creating and managing actions.
+
+## 👏 Credits
+
+- Icons: [Icons8](https://icons8.com/) & [FLATICON](https://www.flaticon.com/)
+- Logos: [Textcraft](https://textcraft.net/)
+- Discord Logo & Color: [Discord](https://discord.com/branding)
