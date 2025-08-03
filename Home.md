@@ -24,4 +24,4 @@ If you want to use Quilt, you need to use the [Quilted Fabric API](https://modri
 
 ---
 
-**Current Wiki Version:** Actions v1.4.1
+**Current Wiki Version:** Actions v1.5.0
